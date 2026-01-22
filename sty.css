@@ -1,0 +1,78 @@
+.h11 {
+    font-size: 11px;
+    text-align: center;
+    border-radius: 25px;
+    border-color: aqua;
+    border: solid red;
+    height: 50px;
+
+
+    background-color: aqua;
+}
+
+.red {
+    color: red;
+}
+
+.green {
+    color: green;
+}
+
+img {
+    margin: auto;
+}
+
+.yellow {
+    color: green;
+    text-align: center;
+    border-color: yellow;
+    background-color: yellow;
+}
+
+.green {
+    color: green;
+}
+
+.azim {
+    margin: auto;
+    text-align: center;
+}
+
+button {
+    background-color: aqua;
+    height: 30px;
+    width: 100px;
+}
+
+table,
+td {
+    height: 40px;
+    width: 550px;
+    margin: auto;
+    border-collapse: collapse;
+    border: solid black;
+    text-align: center;
+}
+
+.greenn {
+    background-color: green;
+    color: white;
+
+}
+
+.blu {
+    width: 1000px;
+    background-color: blue;
+    color: white;
+}
+
+.redd {
+    background-color: red;
+    color: black;
+}
+
+.black {
+    width: 1000px;
+    color: white;
+    background-color: black;
+}
